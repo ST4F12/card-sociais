@@ -1,0 +1,128 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container-cards {
+  display: flex;
+  flex-direction: row;
+  width: 70%;
+  max-width: 1000px;
+  gap: 30px;
+}
+
+.card {
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  gap: 15px;
+}
+
+.card i {
+  font-size: 80px;
+}
+
+.card h2 {
+  font-size: 36px;
+  text-transform: uppercase;
+}
+
+.card p {
+  font-size: 24px;
+  font-weight: 100;
+}
+
+.card a {
+  text-transform: uppercase;
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 20px 0px;
+  width: 100%;
+  border-radius: 40px;
+}
+
+#instagram:hover {
+  background-color: #e22f6c;
+  color: white;
+  cursor: pointer;
+}
+
+#instagram:hover a {
+  background-color: white;
+  color: #e22f6c;
+}
+
+#twitter:hover {
+  background-color: #2092e4;
+  color: white;
+  cursor: pointer;
+}
+
+#twitter:hover a {
+  background-color: white;
+  color: #2092e4;
+}
+
+#youtube:hover {
+  background-color: #eb0a0a;
+  color: white;
+  cursor: pointer;
+}
+
+#youtube:hover a {
+  background-color: white;
+  color: #eb0a0a;
+}
+
+@media (max-width: 1280px) {
+  .container-cards {
+    width: 80%;
+  }
+}
+
+@media (max-width: 1000px) {
+  .container-cards {
+    width: 90%;
+  }
+}
+
+@media (max-width: 950px) {
+  .container-cards {
+    flex-direction: column;
+    width: 40%;
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .container-cards {
+    width: 50%;
+  }
+}
+
+@media (max-width: 550px) {
+  .container-cards {
+    width: 60%;
+  }
+}
+
+@media (max-width: 450px) {
+  .container-cards {
+    width: 85%;
+  }
+}
